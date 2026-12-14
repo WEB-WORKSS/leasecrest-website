@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders src/assets/img/og-image.png (1200x630) with a headless browser. See README. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,600&family=Instrument+Sans:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{background:#f3f4ef;font-family:"Instrument Sans",sans-serif;color:#15201d;position:relative}
+  .slab{position:absolute;right:0;top:0;width:540px;height:630px;background:#0f2b27;border-radius:48px 0 0 48px;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px);background-size:100% 30px}
+  .wrap{position:absolute;left:72px;top:56px;width:570px}
+  .brand{display:flex;align-items:center;gap:14px;font:600 44px/1 "Newsreader",serif;letter-spacing:-.01em}
+  .brand b{color:#0e5a48;font-style:italic;font-weight:600}
+  h1{font:600 70px/1.02 "Newsreader",serif;letter-spacing:-.02em;margin:40px 0 22px}
+  h1 em{color:#0e5a48}
+  p{font-size:23px;line-height:1.4;color:#33423d;margin:0}
+  .pill{position:absolute;left:72px;bottom:54px;background:#fff;border:1px solid #d7ddd6;border-radius:999px;padding:12px 22px;font-weight:600;font-size:19px;display:flex;align-items:center;gap:12px}
+  .pill i{width:12px;height:12px;border-radius:50%;background:#c4932f;box-shadow:0 0 0 5px #f7ecd2}
+  .card{position:absolute;right:56px;top:84px;width:440px;background:#fff;border-radius:18px;padding:22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+  .t{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#5b6a65;margin-bottom:12px}
+  .tag{background:#0f2b27;color:#e6c27a;border-radius:6px;padding:5px 9px;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.06em}
+  .row{display:flex;align-items:center;gap:14px;padding:11px 2px;border-bottom:1px solid #e3e7e1;font-size:16px;font-weight:600}
+  .row:last-of-type{border-bottom:0}
+  .d{flex:none;width:52px;text-align:center;border:1px solid #d7ddd6;border-radius:10px;padding:5px 0;font:600 11px "IBM Plex Mono",monospace;color:#5b6a65;background:#fff}
+  .d b{display:block;font:600 22px/1 "Newsreader",serif;color:#15201d}
+  .row span.x{flex:1}
+  .row span.x small{display:block;font:500 12px "IBM Plex Mono",monospace;color:#5b6a65;margin-top:3px}
+  .v{font:600 11px "IBM Plex Mono",monospace;letter-spacing:.05em;padding:4px 9px;border-radius:6px;white-space:nowrap}
+  .u{background:#fde2df;color:#7d1a12}.s{background:#f7ecd2;color:#6a4808}.l{background:#e7ece7;color:#33423d}
+  .note{margin-top:12px;padding:11px 14px;border-left:3px solid #c4932f;background:#f3f4ef;font-size:14px;color:#33423d;line-height:1.4;border-radius:0 10px 10px 0}
+</style></head>
+<body>
+  <div class="slab"></div>
+  <div class="wrap">
+    <div class="brand"><svg width="50" height="50" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0e5a48"/><path d="M9 6.5h10l4 4v15H9z" fill="#f3f4ef"/><path d="M19 6.5v4h4" fill="none" stroke="#0e5a48" stroke-width="1.2"/><path d="M12 13h7M12 16.5h7M12 20h4" stroke="#0e5a48" stroke-width="1.4" stroke-linecap="round"/><circle cx="21.5" cy="22.5" r="5" fill="#c4932f" stroke="#0e5a48" stroke-width="1.2"/><path d="M19.4 22.6l1.5 1.5 2.8-3" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lease<b>crest</b></span></div>
+    <h1>Every lease term, <em><i>found before it costs you.</i></em></h1>
+    <p>Commercial leases turned into checked data and deadline alerts. Starting in Lagos.</p>
+  </div>
+  <div class="pill"><i></i>In development · pilot partners wanted</div>
+  <div class="card">
+    <div class="t"><span>Ridgeline Estates · 5 leases</span><span class="tag">DEMO DATA</span></div>
+    <div class="row"><span class="d"><b>30</b>Dec 26</span><span class="x">Renewal notice deadline<small>Northgate Advisory · cl. 3.1</small></span><span class="v u">UNDER 45 DAYS</span></div>
+    <div class="row"><span class="d"><b>1</b>Jan 27</span><span class="x">Rent due, 2 years ahead<small>US$677,177 after 10% compounding</small></span><span class="v u">UNDER 45 DAYS</span></div>
+    <div class="row"><span class="d"><b>30</b>Jun 27</span><span class="x">Break notice deadline<small>Copperleaf Studios · 6 months' notice</small></span><span class="v l">LATER</span></div>
+    <div class="row"><span class="d"><b>?</b>Review</span><span class="x">Renewal notice: 6 or 3 months?<small>Handwritten amendment on a scan</small></span><span class="v s">CHECK</span></div>
+    <div class="note">Unclear terms wait for a person. Leasecrest is not legal advice.</div>
+  </div>
+</body></html>
