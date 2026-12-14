@@ -11,7 +11,9 @@
   "address": "",
   "firstMarket": "Nigeria",
 
-  "founders": [],
+  "founders": [
+    { "name": "Isa Ahmad", "title": "Founder & CEO", "linkedin": "", "photo": "", "bio": "" }
+  ],
   "_foundersExample": [
     { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "" }
   ],
