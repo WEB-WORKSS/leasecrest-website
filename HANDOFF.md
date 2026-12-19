@@ -8,7 +8,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 | Item | Current value | Why it matters |
 |---|---|---|
-| **Founders** | Isa Ahmad, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. (The concept's author, Muhammed Babalola Olawale, is not listed, since the concept doesn't say they are a founder.) The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
+| **Founders** | Muhammad Kabir, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. (The concept's author, Muhammed Babalola Olawale, is not listed, since the concept doesn't say they are a founder.) The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
 | **Domain** | `leasecrest.site` | A registrar check on 14 Dec 2026 showed it **available** at US$1.98 for the first year. It has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
 | **Business email** | `hello@leasecrest.site` | A working value only. It must be a real mailbox on that domain. |
 | **Company LinkedIn** | none | The concept could not verify `linkedin.com/company/leasecrest`; it suggests `leasecrest-software` as an alternative. Add the URL once the page exists. |
