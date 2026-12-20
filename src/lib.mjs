@@ -66,6 +66,7 @@ export function founderCards(c) {
       <span class="role">${esc(f.title)}, ${esc(c.name)}</span>
       ${f.bio ? `<p>${esc(f.bio)}</p>` : ''}
       ${f.linkedin ? `<a class="arrow-link" href="${esc(f.linkedin)}" rel="noopener" target="_blank">LinkedIn profile</a>` : ''}
+      ${c.companyLinkedin ? `<a class="arrow-link" href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} on LinkedIn</a>` : ''}
     </article>`).join('')}</div>`;
 }
 const founderLine = (c) => c.founders.map((f) => `<a href="/about/#team">${esc(f.name)}</a>${f.title && f.title !== 'Founder' ? `, ${esc(f.title)}` : ''}`).join('; ');
@@ -97,9 +98,9 @@ export function footer(c) {
         <a class="brand" href="/" aria-label="${esc(c.name)} home">${logoMark()}${wordmark}</a>
         <p>Every lease term, found before it costs you. ${esc(c.name)} turns commercial leases into checked, searchable data with deadline alerts, starting in Lagos, ${esc(c.firstMarket)}.</p>
         ${c.founders.length ? `<p>Founded in ${c.foundedYear} by ${founderLine(c)}.</p>` : ''}
+        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} on LinkedIn</a></p>` : ''}
         <p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>
         ${c.address ? `<p>${esc(c.address)}</p>` : ''}
-        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener">LinkedIn</a></p>` : ''}
       </div>
       <div><h2>Product</h2><ul>
         <li><a href="/product/#lease-abstraction">Lease abstraction</a></li><li><a href="/product/#deadline-alerts">Deadline alerts</a></li><li><a href="/product/#clause-qa">Clause Q&amp;A</a></li><li><a href="/product/#risk-flagging">Risk flagging</a></li><li><a href="/product/#portfolio-dashboard">Portfolio dashboard</a></li><li><a href="/demo/">Live demo</a></li></ul></div>
