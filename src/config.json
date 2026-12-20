@@ -3,7 +3,7 @@
 
   "name": "Leasecrest",
   "domain": "leasecrest.site",
-  "email": "hello@leasecrest.site",
+  "email": "Abdulkabir@leasecrest.site",
   "foundedYear": 2026,
 
   "legalName": "",
@@ -12,7 +12,7 @@
   "firstMarket": "Nigeria",
 
   "founders": [
-    { "name": "Muhammad Kabir", "title": "Founder & CEO", "linkedin": "", "photo": "", "bio": "" }
+    { "name": "Muhammed Abdulkabir", "title": "Founder & CEO", "linkedin": "", "photo": "", "bio": "" }
   ],
   "_foundersExample": [
     { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "" }
